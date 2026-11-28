@@ -1,0 +1,20 @@
+# Main clock and reset
+set_property PACKAGE_PIN W17 [get_ports i_clk]
+set_property IOSTANDARD LVCMOS33 [get_ports i_clk]
+
+set_property PACKAGE_PIN W12 [get_ports i_rst_n]
+set_property IOSTANDARD LVCMOS33 [get_ports i_rst_n]
+
+# Key inputs
+set_property PACKAGE_PIN V14 [get_ports {i_key[1]}]
+set_property PACKAGE_PIN W18 [get_ports {i_key[0]}]
+
+set_property IOSTANDARD LVCMOS33 [get_ports {i_key[1]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {i_key[0]}]
+
+# LED outputs
+set_property PACKAGE_PIN V15 [get_ports {o_led[0]}]
+set_property PACKAGE_PIN V13 [get_ports {o_led[1]}]
+
+set_property IOSTANDARD LVCMOS33 [get_ports {o_led[0]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {o_led[1]}]

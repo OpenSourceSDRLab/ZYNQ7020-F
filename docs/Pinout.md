@@ -1,0 +1,338 @@
+# ZYNQ7020-F pin assignment
+
+FPGA pin assignment of board revisions V1.0 and V1.1.
+
+## QSPI
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| A1 | PS_MIO1_500 | PS_MIO1_QSPI_CS |
+| A2 | PS_MIO2_500 | PS_MIO2_QSPI_DQ0 |
+| F6 | PS_MIO3_500 | PS_MIO3_QSPI_DQ1 |
+| E4 | PS_MIO4_500 | PS_MIO4_QSPI_DQ2 |
+| A3 | PS_MIO5_500 | PS_MIO5_QSPI_DQ3 |
+| A4 | PS_MIO6_500 | PS_MIO6_QSPI_CLK |
+
+## PS ETH
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| D6 | PS_MIO16_501 | PHY1_TXCK |
+| E9 | PS_MIO17_501 | PHY1_TXD0 |
+| A7 | PS_MIO18_501 | PHY1_TXD1 |
+| E10 | PS_MIO19_501 | PHY1_TXD2 |
+| A8 | PS_MIO20_501 | PHY1_TXD3 |
+| F11 | PS_MIO21_501 | PHY1_TXCTL |
+| A14 | PS_MIO22_501 | PHY1_RXCK |
+| E11 | PS_MIO23_501 | PHY1_RXD0 |
+| B7 | PS_MIO24_501 | PHY1_RXD1 |
+| F12 | PS_MIO25_501 | PHY1_RXD2 |
+| A13 | PS_MIO26_501 | PHY1_RXD3 |
+| D7 | PS_MIO27_501 | PHY1_RXCTL |
+| D10 | PS_MIO52_501 | PHY1_MDC |
+| C12 | PS_MIO53_501 | PHY1_MDIO |
+
+## PS LED
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| D5 | PS_MIO7_500 | PS_MIO7_LED2 |
+| E5 | PS_MIO8_500 | PS_MIO8_LED1 |
+
+## SD CARD
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| E14 | PS_MIO40_501 | SD_CLK |
+| C8 | PS_MIO41_501 | SD_CMD |
+| D8 | PS_MIO42_501 | SD_D0 |
+| B11 | PS_MIO43_501 | SD_D1 |
+| E13 | PS_MIO44_501 | SD_D2 |
+| B9 | PS_MIO45_501 | SD_D3 |
+| C4 | PS_MIO9_500 | PS_MIO9_SD_CD |
+
+## USB
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| A12 | PS_MIO28_501 | USB_DATA4 |
+| E8 | PS_MIO29_501 | USB_DIR |
+| A11 | PS_MIO30_501 | USB_STP |
+| F9 | PS_MIO31_501 | USB_NXT |
+| C7 | PS_MIO32_501 | USB_DATA0 |
+| G13 | PS_MIO33_501 | USB_DATA1 |
+| B12 | PS_MIO34_501 | USB_DATA2 |
+| F14 | PS_MIO35_501 | USB_DATA3 |
+| A9 | PS_MIO36_501 | USB_CLK |
+| B14 | PS_MIO37_501 | USB_DATA5 |
+| F13 | PS_MIO38_501 | USB_DATA6 |
+| C13 | PS_MIO39_501 | USB_DATA7 |
+| A6 | PS_MIO13_500 | PS_MIO13_USB_RST |
+
+## PS KEY
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| G6 | PS_MIO0_500 | PS_MIO0_KEY1 |
+| C5 | PS_MIO12_500 | PS_MIO12_KEY2 |
+
+## EMMC
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| D12 | PS_MIO46_501 | MMC_DAT0 |
+| B10 | PS_MIO47_501 | MMC_CMD |
+| D11 | PS_MIO48_501 | MMC_CLK |
+| C14 | PS_MIO49_501 | MMC_DAT1 |
+| D13 | PS_MIO50_501 | MMC_DAT2 |
+| C10 | PS_MIO51_501 | MMC_DAT3 |
+
+## I2C
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| B6 | PS_MIO14_500 | PS_MIO14_IIC0_SCL |
+| E6 | PS_MIO15_500 | PS_MIO15_IIC0_SDA |
+
+## UART
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| G7 | PS_MIO10_500 | PS_MIO10_UART_RX |
+| B4 | PS_MIO11_500 | PS_MIO11_UART_TX |
+
+## 40 PIN
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| W12 | IO_L4N_T0_13 | IO1_N |
+| V12 | IO_L4P_T0_13 | IO1_P |
+| V9 | IO_L1N_T0_13 | IO2_N |
+| V10 | IO_L1P_T0_13 | IO2_P |
+| U9 | IO_L6N_T0_VREF_13 | IO3_N |
+| U10 | IO_L6P_T0_13 | IO3_P |
+| AB12 | IO_L7N_T1_13 | IO4_N |
+| AA12 | IO_L7P_T1_13 | IO4_P |
+| Y10 | IO_L10N_T1_13 | IO5_N |
+| Y11 | IO_L10P_T1_13 | IO5_P |
+| U11 | IO_L5N_T0_13 | IO6_N |
+| U12 | IO_L5P_T0_13 | IO6_P |
+| AB9 | IO_L9N_T1_DQS_13 | IO7_N |
+| AB10 | IO_L9P_T1_DQS_13 | IO7_P |
+| AB11 | IO_L8N_T1_13 | IO8_N |
+| AA11 | IO_L8P_T1_13 | IO8_P |
+| W8 | IO_L2N_T0_13 | IO9_N |
+| V8 | IO_L2P_T0_13 | IO9_P |
+| W10 | IO_L3N_T0_DQS_13 | IO10_N |
+| W11 | IO_L3P_T0_DQS_13 | IO10_P |
+| AB6 | IO_L17N_T2_13 | IO11_N |
+| AB7 | IO_L17P_T2_13 | IO11_P |
+| AA8 | IO_L11N_T1_SRCC_13 | IO12_N |
+| AA9 | IO_L11P_T1_SRCC_13 | IO12_P |
+| AB4 | IO_L16N_T2_13 | IO13_N |
+| AB5 | IO_L16P_T2_13 | IO13_P |
+| AA6 | IO_L14N_T2_SRCC_13 | IO14_N |
+| AA7 | IO_L14P_T2_SRCC_13 | IO14_P |
+| Y5 | IO_L13N_T2_MRCC_13 | IO15_N |
+| Y6 | IO_L13P_T2_MRCC_13 | IO15_P |
+| AA4 | IO_L18N_T2_13 | IO16_N |
+| Y4 | IO_L18P_T2_13 | IO16_P |
+| AB1 | IO_L15N_T2_DQS_13 | IO17_N |
+| AB2 | IO_L15P_T2_DQS_13 | IO17_P |
+
+## FMC
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| L19 | IO_L12N_T1_MRCC_34 | FMC_CLK0_N |
+| L18 | IO_L12P_T1_MRCC_34 | FMC_CLK0_P |
+| C19 | IO_L12N_T1_MRCC_35 | FMC_CLK1_N |
+| D18 | IO_L12P_T1_MRCC_35 | FMC_CLK1_P |
+| M20 | IO_L13N_T2_MRCC_34 | FMC_LA00_CC_N |
+| M19 | IO_L13P_T2_MRCC_34 | FMC_LA00_CC_P |
+| N20 | IO_L14N_T2_SRCC_34 | FMC_LA01_CC_N |
+| N19 | IO_L14P_T2_SRCC_34 | FMC_LA01_CC_P |
+| P18 | IO_L20N_T3_34 | FMC_LA02_N |
+| P17 | IO_L20P_T3_34 | FMC_LA02_P |
+| P22 | IO_L16N_T2_34 | FMC_LA03_N |
+| N22 | IO_L16P_T2_34 | FMC_LA03_P |
+| M22 | IO_L15N_T2_DQS_34 | FMC_LA04_N |
+| M21 | IO_L15P_T2_DQS_34 | FMC_LA04_P |
+| K18 | IO_L7N_T1_34 | FMC_LA05_N |
+| J18 | IO_L7P_T1_34 | FMC_LA05_P |
+| L22 | IO_L10N_T1_34 | FMC_LA06_N |
+| L21 | IO_L10P_T1_34 | FMC_LA06_P |
+| T17 | IO_L21N_T3_DQS_34 | FMC_LA07_N |
+| T16 | IO_L21P_T3_DQS_34 | FMC_LA07_P |
+| J22 | IO_L8N_T1_34 | FMC_LA08_N |
+| J21 | IO_L8P_T1_34 | FMC_LA08_P |
+| R21 | IO_L17N_T2_34 | FMC_LA09_N |
+| R20 | IO_L17P_T2_34 | FMC_LA09_P |
+| T19 | IO_L22N_T3_34 | FMC_LA10_N |
+| R19 | IO_L22P_T3_34 | FMC_LA10_P |
+| N18 | IO_L5N_T0_34 | FMC_LA11_N |
+| N17 | IO_L5P_T0_34 | FMC_LA11_P |
+| P21 | IO_L18N_T2_34 | FMC_LA12_N |
+| P20 | IO_L18P_T2_34 | FMC_LA12_P |
+| M17 | IO_L4N_T0_34 | FMC_LA13_N |
+| L17 | IO_L4P_T0_34 | FMC_LA13_P |
+| K20 | IO_L11N_T1_SRCC_34 | FMC_LA14_N |
+| K19 | IO_L11P_T1_SRCC_34 | FMC_LA14_P |
+| J17 | IO_L2N_T0_34 | FMC_LA15_N |
+| J16 | IO_L2P_T0_34 | FMC_LA15_P |
+| K21 | IO_L9N_T1_DQS_34 | FMC_LA16_N |
+| J20 | IO_L9P_T1_DQS_34 | FMC_LA16_P |
+| B20 | IO_L13N_T2_MRCC_35 | FMC_LA17_CC_N |
+| B19 | IO_L13P_T2_MRCC_35 | FMC_LA17_CC_P |
+| C20 | IO_L14N_T2_AD4N_SRCC_35 | FMC_LA18_CC_N |
+| D20 | IO_L14P_T2_AD4P_SRCC_35 | FMC_LA18_CC_P |
+| G16 | IO_L4N_T0_35 | FMC_LA19_N |
+| G15 | IO_L4P_T0_35 | FMC_LA19_P |
+| G21 | IO_L22N_T3_AD7N_35 | FMC_LA20_N |
+| G20 | IO_L22P_T3_AD7P_35 | FMC_LA20_P |
+| E20 | IO_L21N_T3_DQS_AD14N_35 | FMC_LA21_N |
+| E19 | IO_L21P_T3_DQS_AD14P_35 | FMC_LA21_P |
+| F19 | IO_L20N_T3_AD6N_35 | FMC_LA22_N |
+| G19 | IO_L20P_T3_AD6P_35 | FMC_LA22_P |
+| D15 | IO_L3N_T0_DQS_AD1N_35 | FMC_LA23_N |
+| E15 | IO_L3P_T0_DQS_AD1P_35 | FMC_LA23_P |
+| A19 | IO_L10N_T1_AD11N_35 | FMC_LA24_N |
+| A18 | IO_L10P_T1_AD11P_35 | FMC_LA24_P |
+| C22 | IO_L16N_T2_35 | FMC_LA25_N |
+| D22 | IO_L16P_T2_35 | FMC_LA25_P |
+| E18 | IO_L5N_T0_AD9N_35 | FMC_LA26_N |
+| F18 | IO_L5P_T0_AD9P_35 | FMC_LA26_P |
+| D21 | IO_L17N_T2_AD5N_35 | FMC_LA27_N |
+| E21 | IO_L17P_T2_AD5P_35 | FMC_LA27_P |
+| A17 | IO_L9N_T1_DQS_AD3N_35 | FMC_LA28_N |
+| A16 | IO_L9P_T1_DQS_AD3P_35 | FMC_LA28_P |
+| C18 | IO_L11N_T1_SRCC_35 | FMC_LA29_N |
+| C17 | IO_L11P_T1_SRCC_35 | FMC_LA29_P |
+| B15 | IO_L7N_T1_AD2N_35 | FMC_LA30_N |
+| C15 | IO_L7P_T1_AD2P_35 | FMC_LA30_P |
+| B17 | IO_L8N_T1_AD10N_35 | FMC_LA31_N |
+| B16 | IO_L8P_T1_AD10P_35 | FMC_LA31_P |
+| A22 | IO_L15N_T2_DQS_AD12N_35 | FMC_LA32_N |
+| A21 | IO_L15P_T2_DQS_AD12P_35 | FMC_LA32_P |
+| B22 | IO_L18N_T2_AD13N_35 | FMC_LA33_N |
+| B21 | IO_L18P_T2_AD13P_35 | FMC_LA33_P |
+
+## FMC COM
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| AB14 | IO_L24P_T3_33 | FMC_PRSNT |
+| R7 | IO_0_13 | FMC_SCL |
+| U7 | IO_25_13 | FMC_SDA |
+| F17 | IO_L6N_T0_VREF_35 | FMC_VREF |
+| H20 | IO_L19N_T3_VREF_35 | FMC_VREF |
+| M16 | IO_L6N_T0_VREF_34 | FMC_VREF |
+| P15 | IO_L19N_T3_VREF_34 | FMC_VREF |
+
+## PL ETH
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| Y19 | IO_L11P_T1_SRCC_33 | PHY2_RXCK |
+| V19 | IO_L6N_T0_VREF_33 | PHY2_RXCTL |
+| W20 | IO_L4P_T0_33 | PHY2_RXD0 |
+| W21 | IO_L4N_T0_33 | PHY2_RXD1 |
+| U20 | IO_L5P_T0_33 | PHY2_RXD2 |
+| V20 | IO_L5N_T0_33 | PHY2_RXD3 |
+| AB22 | IO_L7N_T1_33 | PHY2_TXCK |
+| AB21 | IO_L8N_T1_33 | PHY2_TXCTL |
+| T21 | IO_L1P_T0_33 | PHY2_TXD0 |
+| U21 | IO_L1N_T0_33 | PHY2_TXD1 |
+| AA22 | IO_L7P_T1_33 | PHY2_TXD2 |
+| AA21 | IO_L8P_T1_33 | PHY2_TXD3 |
+| Y21 | IO_L9N_T1_DQS_33 | PHY2_RST |
+| AB20 | IO_L10N_T1_33 | PHY2_MDC |
+| AB19 | IO_L10P_T1_33 | PHY2_MDIO |
+
+## CAN
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| Y14 | IO_L22P_T3_33 | CAN1_RX |
+| AA14 | IO_L22N_T3_33 | CAN1_TX |
+| W15 | IO_L21P_T3_DQS_33 | CAN2_RX |
+| Y15 | IO_L21N_T3_DQS_33 | CAN2_TX |
+
+## PL LED
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| V15 | IO_L19N_T3_VREF_33 | PL_LED1 |
+| V13 | IO_L20P_T3_33 | PL_LED2 |
+
+## HDMI
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| Y16 | IO_L14N_T2_SRCC_33 | HDMI1_CLK_N |
+| W16 | IO_L14P_T2_SRCC_33 | HDMI1_CLK_P |
+| AB17 | IO_L17N_T2_33 | HDMI1_DATA0_N |
+| AA17 | IO_L17P_T2_33 | HDMI1_DATA0_P |
+| V17 | IO_L16N_T2_33 | HDMI1_DATA1_N |
+| U17 | IO_L16P_T2_33 | HDMI1_DATA1_P |
+| U16 | IO_L15N_T2_DQS_33 | HDMI1_DATA2_N |
+| U15 | IO_L15P_T2_DQS_33 | HDMI1_DATA2_P |
+| Y18 | IO_L12P_T1_MRCC_33 | HDMI1_HPD |
+| AA16 | IO_L18P_T2_33 | HDMI1_SCL |
+| AB16 | IO_L18N_T2_33 | HDMI1_SDA |
+
+## RS485
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| AA19 | IO_L11N_T1_SRCC_33 | RS485_RXD1 |
+| W22 | IO_L3N_T0_DQS_33 | RS485_TXD1 |
+| Y20 | IO_L9P_T1_DQS_33 | RS485_DE1 |
+| V22 | IO_L3P_T0_DQS_33 | RS485_RXD2 |
+| T22 | IO_L2P_T0_33 | RS485_TXD2 |
+| U22 | IO_L2N_T0_33 | RS485_DE2 |
+
+## PL KEY
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| W18 | IO_L13N_T2_MRCC_33 | PL_KEY1 |
+| V14 | IO_L19P_T3_33 | PL_KEY2 |
+
+## MIPI
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| Y8 | IO_L12N_T1_MRCC_13 | MIPI_CLK_N |
+| Y9 | IO_L12P_T1_MRCC_13 | MIPI_CLK_P |
+| W5 | IO_L24N_T3_13 | MIPI_LAN0_N |
+| W6 | IO_L24P_T3_13 | MIPI_LAN0_P |
+| U4 | IO_L20N_T3_13 | MIPI_LAN1_N |
+| T4 | IO_L20P_T3_13 | MIPI_LAN1_P |
+| T6 | IO_L19N_T3_VREF_13 | MIPI_LP0_N |
+| R6 | IO_L19P_T3_13 | MIPI_LP0_P |
+| W7 | IO_L23N_T3_13 | MIPI_LP1_N |
+| V7 | IO_L23P_T3_13 | MIPI_LP1_P |
+| U5 | IO_L22N_T3_13 | MIPI_LPCLK_N |
+| U6 | IO_L22P_T3_13 | MIPI_LPCLK_P |
+| U14 | IO_25_33 | CAM_CLK |
+| AB15 | IO_L24N_T3_33 | CAM_GPIO |
+| V5 | IO_L21P_T3_DQS_13 | CAM_SCL |
+| V4 | IO_L21N_T3_DQS_13 | CAM_SDA |
+
+## LCD
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| AA13 | IO_L23N_T3_33 | LCD_CS |
+| W13 | IO_L20N_T3_33 | LCD_DC |
+| Y13 | IO_L23P_T3_33 | LCD_LED |
+| AA18 | IO_L12N_T1_MRCC_33 | LCD_RST |
+| V18 | IO_L6P_T0_33 | LCD_SCL |
+| U19 | IO_0_33 | LCD_SDA |
+
+## PL CLK
+
+| Pin | Signal / pin name | Net on the board |
+|---|---|---|
+| W17 | IO_L13P_T2_MRCC_33 | PL_CLK |

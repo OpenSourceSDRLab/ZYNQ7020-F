@@ -1,0 +1,27 @@
+/include/ "system-conf.dtsi"
+
+/ {
+	model = "OpenSourceSDRLab Zynq Development Board";
+	compatible = "opensourcesdrlab,zynq", "xlnx,zynq-7000";
+	aliases {
+		ethernet0 = "&gem0";
+		serial0 = "&uart0";
+	};
+
+	usb_phy0: usb_phy@0 {
+		compatible = "ulpi-phy";
+		#phy-cells = <0>;
+		reg = <0xe0002000 0x1000>;
+		view-port = <0x0170>;
+		drv-vbus;
+	};
+};
+
+&uart0 {
+	u-boot,dm-pre-reloc;
+};
+
+&usb0 {
+	dr_mode = "host";	
+	usb-phy = <&usb_phy0>;
+};
